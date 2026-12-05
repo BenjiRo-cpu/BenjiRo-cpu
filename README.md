@@ -38,6 +38,12 @@
   <img alt="Serpiente comiéndose mis contribuciones" src="https://raw.githubusercontent.com/BenjiRo-cpu/BenjiRo-cpu/output/github-snake-dark.svg" width="90%"/>
 </picture>
 
+<img src="assets/divider.svg" alt="" width="100%"/>
+
+<img src="assets/t-contacto.svg" alt="05 / hablemos" width="100%"/>
+
+<a href="https://www.linkedin.com/in/javierbenjaminromerocanela/"><img src="assets/btn-linkedin.svg" alt="Conectemos en LinkedIn" width="46%"/></a>
+
 <img src="assets/footer.svg" alt="" width="100%"/>
 
 </div>
