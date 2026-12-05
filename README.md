@@ -24,9 +24,11 @@
 
 <img src="assets/t-proyectos.svg" alt="03 / proyectos" width="100%"/>
 
-<a href="https://github.com/BenjiRo-cpu/Benji-Gadgets.com"><img src="assets/card-gadgets.svg" alt="Benji-Gadgets" width="31%"/></a>
-<a href="https://github.com/BenjiRo-cpu/Benjiro-Neural-Network-Visualizer"><img src="assets/card-neural.svg" alt="Neural Network Visualizer" width="31%"/></a>
+<a href="https://github.com/BenjiRo-cpu/IXTLI"><img src="assets/feat-ixtli.svg" alt="IXTLI — Investigación con evidencia. Alcance explícito." width="48%"/></a>
+<a href="https://github.com/BenjiRo-cpu/Benjiro-Neural-Network-Visualizer"><img src="assets/feat-neural.svg" alt="Neural Network Visualizer" width="48%"/></a>
+
 <a href="https://github.com/BenjiRo-cpu/tlamatini-whatsapp"><img src="assets/card-tlamatini.svg" alt="tlamatini-whatsapp" width="31%"/></a>
+<img src="assets/card-soon.svg" alt="Próximamente: agentes pequeños con IA" width="31%"/>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
