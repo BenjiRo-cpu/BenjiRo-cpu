@@ -42,7 +42,9 @@
 
 <img src="assets/t-contacto.svg" alt="05 / hablemos" width="100%"/>
 
-<a href="https://www.linkedin.com/in/javierbenjaminromerocanela/"><img src="assets/btn-linkedin.svg" alt="Conectemos en LinkedIn" width="46%"/></a>
+<a href="https://www.linkedin.com/in/javierbenjaminromerocanela/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="31%"/></a>
+<a href="mailto:romerobenjamin957@gmail.com"><img src="assets/btn-email.svg" alt="Correo" width="31%"/></a>
+<a href="https://github.com/BenjiRo-cpu"><img src="assets/btn-github.svg" alt="GitHub" width="31%"/></a>
 
 <img src="assets/footer.svg" alt="" width="100%"/>
 
