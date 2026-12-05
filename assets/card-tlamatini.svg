@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230" width="380" height="230">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3df5a0"/><stop offset="1" stop-color="#00f0ff"/></linearGradient>
+<radialGradient id="rg" cx="100%" cy="0%" r="80%"><stop offset="0" stop-color="#3df5a0" stop-opacity=".22"/><stop offset="1" stop-color="#3df5a0" stop-opacity="0"/></radialGradient>
+<filter id="gl" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<style>.b{stroke-dasharray:60 900;animation:d 5s linear infinite}@keyframes d{to{stroke-dashoffset:-960}}</style>
+<rect x="1" y="1" width="378" height="228" rx="18" fill="#0d1218"/>
+<rect x="1" y="1" width="378" height="228" rx="18" fill="url(#rg)"/>
+<rect x="1" y="1" width="378" height="228" rx="18" fill="none" stroke="#fff" stroke-opacity=".08"/>
+<rect class="b" x="1" y="1" width="378" height="228" rx="18" fill="none" stroke="url(#g)" stroke-width="2" pathLength="960"/>
+<g transform="translate(288 22)"><g fill="none" stroke="url(#g)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" filter="url(#gl)"><path d="M10 8h48a6 6 0 0 1 6 6v24a6 6 0 0 1-6 6H30l-12 10V44h-8a6 6 0 0 1-6-6V14a6 6 0 0 1 6-6z"/></g><g fill="url(#g)"><circle cx="24" cy="26" r="3"><animate attributeName="cy" values="26;21;26" dur="1.3s" begin="0s" repeatCount="indefinite"/></circle><circle cx="34" cy="26" r="3"><animate attributeName="cy" values="26;21;26" dur="1.3s" begin="0.18s" repeatCount="indefinite"/></circle><circle cx="44" cy="26" r="3"><animate attributeName="cy" values="26;21;26" dur="1.3s" begin="0.36s" repeatCount="indefinite"/></circle></g></g>
+<text x="28" y="48" font-family="'Cascadia Code',Consolas,'Courier New',monospace" font-size="12.5" fill="#3df5a0" letter-spacing="1.5">IA · WHATSAPP</text>
+<text x="28" y="84" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="22" fill="#f0f6fc" letter-spacing="-.3">tlamatini-whatsapp</text>
+<text x="28" y="112" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#9da7b3">Agente educativo de historia de</text><text x="28" y="134" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#9da7b3">México con Llama 3.2, RAG,</text><text x="28" y="156" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#9da7b3">Qdrant y function calling.</text>
+<circle cx="30" cy="200" r="5" fill="#3776ab"/><text x="44" y="205" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#c9d1d9">Python</text>
+<text x="352" y="205" text-anchor="end" font-family="'Cascadia Code',Consolas,'Courier New',monospace" font-size="13.5" fill="#3df5a0">ver repo →</text>
+</svg>

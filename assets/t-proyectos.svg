@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 70" width="1200" height="70">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00f0ff"/><stop offset="1" stop-color="#ff2bd6"/></linearGradient></defs>
+<style>.n{font:600 16px 'Cascadia Code',Consolas,'Courier New',monospace;fill:#00f0ff}.t{font:700 34px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#f0f6fc;letter-spacing:-.5px}
+.u{stroke-dasharray:120;animation:u 3.5s ease-in-out infinite}@keyframes u{0%{stroke-dashoffset:120}50%,100%{stroke-dashoffset:0}}</style>
+<text class="n" x="600" y="30" text-anchor="middle">03 /</text>
+<text class="t" x="600" y="62" text-anchor="middle">proyectos</text>
+<line class="u" x1="540" y1="68" x2="660" y2="68" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+</svg>
